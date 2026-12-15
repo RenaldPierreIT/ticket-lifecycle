@@ -127,7 +127,6 @@ The fix was confirmed with the user, and the ticket was subsequently marked as r
 <img width="833" height="968" alt="Screenshot 2026-02-27 223047" src="https://github.com/user-attachments/assets/8cbea6f2-9e21-4b4c-b190-4f4163c254da" />
 
 <br>
-<br>
 
 **As a Help Desk Agent (John)**
 - Navigate to the Admin/Analyst Login Page: [Admin Login](http://localhost/osTicket/scp/login.php)
@@ -200,8 +199,7 @@ The ticket has been marked as resolved and is now officially closed.
   - **Priority** → Sev-B (or Sev-A depending on urgency)
   - **Department** → Support Department
 
-**Reason**:
-Although the issue affects only one device, it belongs to a senior executive, making it potentially business-critical and requiring priority attention.
+**Reason**: Although the issue affects only one device, it belongs to a senior executive, making it potentially business-critical and requiring priority attention.
 
 <img width="948" height="284" alt="Screenshot 2026-03-01 172814" src="https://github.com/user-attachments/assets/e924a27b-1fb6-47f0-a0e9-9984c6cd0551" />
 
@@ -227,11 +225,14 @@ Performed power-related troubleshooting and determined that the device had exper
 <img width="960" height="781" alt="Screenshot 2026-03-01 175356" src="https://github.com/user-attachments/assets/dc09ccbe-9407-4a50-b033-fe6dce9dcc2b" />
 
 <br>
-<br>
 
 The ticket is ready for closure after restoring the user's access and ensuring business continuity.
 
 <img width="657" height="235" alt="Screenshot 2026-03-01 175625" src="https://github.com/user-attachments/assets/bcb9d58f-58de-4167-b7e1-7e82a5a86d87" />
+
+<br>
+<br>
+This officially concludes the osTicket tutorial. 
 
 <h2>Purpose</h2>
 
