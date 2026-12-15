@@ -118,7 +118,7 @@ The fix was confirmed with the user, and the ticket was subsequently marked as r
 <h3>Scenario 2: Accounting Department – Adobe Upgrade Required (Application Not Working)</h3>
 </div>
 
-**As an End-User**
+**As an End-User (Ken)**
 1. Navigate to the end user's support ticketing page: [Support Center](http://localhost/osTicket)
 2. Create a new ticket with the following details:
   - **Subject**: Adobe not opening invoices
@@ -233,9 +233,8 @@ The ticket is ready for closure after restoring the user's access and ensuring b
 
 <img width="657" height="235" alt="Screenshot 2026-03-01 175625" src="https://github.com/user-attachments/assets/bcb9d58f-58de-4167-b7e1-7e82a5a86d87" />
 
-This officially concludes the osTicket tutorial. 
-
 <h2>Purpose</h2>
+
 This repository demonstrates the lifecycle of a support ticket within the osTicket help desk system, highlighting how technical issues are managed in a structured IT support environment.
 
 The project walks through the complete ticket management workflow, including ticket creation, categorization, assignment to support agents, communication with end users, troubleshooting, and final resolution.
