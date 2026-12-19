@@ -230,7 +230,7 @@ The ticket is ready for closure after restoring the user's access and ensuring b
 
 <br>
 <br>
-This officially concludes the osTicket tutorial. 
+This officially concludes the osTicket lifecycle tutorial. 
 
 <h2>Purpose</h2>
 
